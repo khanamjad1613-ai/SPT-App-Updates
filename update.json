@@ -1,9 +1,9 @@
 {
   "app": "SPT Business Manager",
-  "versionName": "1.0.179",
-  "versionCode": 100179,
-  "releaseNotes": "Add network state permission for offline sync retry",
-  "downloadUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/download/v1.0.179/app-debug.apk",
-  "releaseUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/tag/v1.0.179",
+  "versionName": "1.0.178",
+  "versionCode": 100178,
+  "releaseNotes": "Add protected offline change queue and reconnect sync retry",
+  "downloadUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/download/v1.0.178/app-debug.apk",
+  "releaseUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/tag/v1.0.178",
   "mandatory": false
 }\n
