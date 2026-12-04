@@ -1,0 +1,9 @@
+{
+  "app": "SPT Business Manager",
+  "versionName": "1.0.0",
+  "versionCode": 1,
+  "releaseNotes": "Initial update feed. The first automated APK release will be published after update publishing is connected.",
+  "downloadUrl": "",
+  "releaseUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases",
+  "mandatory": false
+}
