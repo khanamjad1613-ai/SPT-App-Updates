@@ -1,9 +1,9 @@
 {
   "app": "SPT Business Manager",
-  "versionName": "1.0.180",
-  "versionCode": 100180,
-  "releaseNotes": "Add WorkManager dependency for scheduled personal Drive backups",
-  "downloadUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/download/v1.0.180/app-debug.apk",
-  "releaseUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/tag/v1.0.180",
+  "versionName": "1.0.184",
+  "versionCode": 100184,
+  "releaseNotes": "Fix backup state initialization order",
+  "downloadUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/download/v1.0.184/app-debug.apk",
+  "releaseUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/tag/v1.0.184",
   "mandatory": false
 }\n
