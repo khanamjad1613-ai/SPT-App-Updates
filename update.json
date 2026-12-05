@@ -1,9 +1,9 @@
 {
   "app": "SPT Business Manager",
-  "versionName": "1.0.204",
-  "versionCode": 100204,
-  "releaseNotes": "Show startup update prompt with in-app install action",
-  "downloadUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/download/v1.0.204/app-debug.apk",
-  "releaseUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/tag/v1.0.204",
+  "versionName": "1.0.205",
+  "versionCode": 100205,
+  "releaseNotes": "Redesign SPT dashboard for plywood and timber merchant workflow",
+  "downloadUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/download/v1.0.205/app-debug.apk",
+  "releaseUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/tag/v1.0.205",
   "mandatory": false
 }\n
