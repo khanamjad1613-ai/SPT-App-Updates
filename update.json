@@ -1,9 +1,9 @@
 {
   "app": "SPT Business Manager",
-  "versionName": "1.0.210",
-  "versionCode": 100210,
-  "releaseNotes": "Show actual stock unit on sales invoices",
-  "downloadUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/download/v1.0.210/app-debug.apk",
-  "releaseUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/tag/v1.0.210",
+  "versionName": "1.0.211",
+  "versionCode": 100211,
+  "releaseNotes": "Polish SPT login, immersive screen and dashboard navigation",
+  "downloadUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/download/v1.0.211/app-debug.apk",
+  "releaseUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/tag/v1.0.211",
   "mandatory": false
 }\n
