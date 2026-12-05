@@ -1,9 +1,9 @@
 {
   "app": "SPT Business Manager",
-  "versionName": "1.0.212",
-  "versionCode": 100212,
-  "releaseNotes": "Polish stock tools, filters and settings lists",
-  "downloadUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/download/v1.0.212/app-debug.apk",
-  "releaseUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/tag/v1.0.212",
+  "versionName": "1.0.213",
+  "versionCode": 100213,
+  "releaseNotes": "Standardize professional cards across all business lists",
+  "downloadUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/download/v1.0.213/app-debug.apk",
+  "releaseUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/tag/v1.0.213",
   "mandatory": false
 }\n
