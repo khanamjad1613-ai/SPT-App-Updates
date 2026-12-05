@@ -1,9 +1,9 @@
 {
   "app": "SPT Business Manager",
-  "versionName": "1.0.202",
-  "versionCode": 100202,
-  "releaseNotes": "Fix manifest receiver insertion newline",
-  "downloadUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/download/v1.0.202/app-debug.apk",
-  "releaseUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/tag/v1.0.202",
+  "versionName": "1.0.200",
+  "versionCode": 100200,
+  "releaseNotes": "Add in-app SPT update download and Android installer handoff",
+  "downloadUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/download/v1.0.200/app-debug.apk",
+  "releaseUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/tag/v1.0.200",
   "mandatory": false
 }\n
