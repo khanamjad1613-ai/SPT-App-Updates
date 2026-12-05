@@ -1,9 +1,9 @@
 {
   "app": "SPT Business Manager",
-  "versionName": "1.0.211",
-  "versionCode": 100211,
-  "releaseNotes": "Polish SPT login, immersive screen and dashboard navigation",
-  "downloadUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/download/v1.0.211/app-debug.apk",
-  "releaseUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/tag/v1.0.211",
+  "versionName": "1.0.212",
+  "versionCode": 100212,
+  "releaseNotes": "Polish stock tools, filters and settings lists",
+  "downloadUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/download/v1.0.212/app-debug.apk",
+  "releaseUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/tag/v1.0.212",
   "mandatory": false
 }\n
