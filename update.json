@@ -1,9 +1,9 @@
 {
   "app": "SPT Business Manager",
-  "versionName": "1.0.317",
-  "versionCode": 100317,
-  "releaseNotes": "Remove Admin and Staff roles; auto-join all accounts to shared SPT workspace",
-  "downloadUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/download/v1.0.317/app-debug.apk",
-  "releaseUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/tag/v1.0.317",
+  "versionName": "1.0.319",
+  "versionCode": 100319,
+  "releaseNotes": "Remove leftover owner and staff approval code",
+  "downloadUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/download/v1.0.319/app-debug.apk",
+  "releaseUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/tag/v1.0.319",
   "mandatory": false
 }\n
