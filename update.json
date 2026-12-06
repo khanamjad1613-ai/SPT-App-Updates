@@ -1,9 +1,9 @@
 {
   "app": "SPT Business Manager",
-  "versionName": "1.0.272",
-  "versionCode": 100272,
-  "releaseNotes": "Make stock category editable and expose stock delete actions",
-  "downloadUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/download/v1.0.272/app-debug.apk",
-  "releaseUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/tag/v1.0.272",
+  "versionName": "1.0.273",
+  "versionCode": 100273,
+  "releaseNotes": "Show stock items in compact editable list rows",
+  "downloadUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/download/v1.0.273/app-debug.apk",
+  "releaseUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/tag/v1.0.273",
   "mandatory": false
 }\n
