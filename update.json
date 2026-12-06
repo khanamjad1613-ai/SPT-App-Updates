@@ -1,9 +1,9 @@
 {
   "app": "SPT Business Manager",
-  "versionName": "1.0.303",
-  "versionCode": 100303,
-  "releaseNotes": "Restore previous approved Home dashboard layout",
-  "downloadUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/download/v1.0.303/app-debug.apk",
-  "releaseUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/tag/v1.0.303",
+  "versionName": "1.0.304",
+  "versionCode": 100304,
+  "releaseNotes": "Restore earlier Home dashboard without six quick actions",
+  "downloadUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/download/v1.0.304/app-debug.apk",
+  "releaseUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/tag/v1.0.304",
   "mandatory": false
 }\n
