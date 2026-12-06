@@ -1,9 +1,9 @@
 {
   "app": "SPT Business Manager",
-  "versionName": "1.0.306",
-  "versionCode": 100306,
-  "releaseNotes": "Protect background backups and retain previous restore point",
-  "downloadUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/download/v1.0.306/app-debug.apk",
-  "releaseUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/tag/v1.0.306",
+  "versionName": "1.0.307",
+  "versionCode": 100307,
+  "releaseNotes": "Add stable per-record sync identifiers to local database",
+  "downloadUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/download/v1.0.307/app-debug.apk",
+  "releaseUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/tag/v1.0.307",
   "mandatory": false
 }\n
