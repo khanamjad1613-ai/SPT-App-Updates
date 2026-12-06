@@ -1,9 +1,9 @@
 {
   "app": "SPT Business Manager",
-  "versionName": "1.0.225",
-  "versionCode": 100225,
-  "releaseNotes": "Redesign stock overview metrics and search row",
-  "downloadUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/download/v1.0.225/app-debug.apk",
-  "releaseUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/tag/v1.0.225",
+  "versionName": "1.0.226",
+  "versionCode": 100226,
+  "releaseNotes": "Add reference-style Challans Bills Payments tabs to Entries",
+  "downloadUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/download/v1.0.226/app-debug.apk",
+  "releaseUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/tag/v1.0.226",
   "mandatory": false
 }\n
