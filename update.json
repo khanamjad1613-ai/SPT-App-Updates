@@ -1,9 +1,9 @@
 {
   "app": "SPT Business Manager",
-  "versionName": "1.0.318",
-  "versionCode": 100318,
-  "releaseNotes": "Allow equal self-managed membership for every SPT account",
-  "downloadUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/download/v1.0.318/app-debug.apk",
-  "releaseUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/tag/v1.0.318",
+  "versionName": "1.0.317",
+  "versionCode": 100317,
+  "releaseNotes": "Remove Admin and Staff roles; auto-join all accounts to shared SPT workspace",
+  "downloadUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/download/v1.0.317/app-debug.apk",
+  "releaseUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/tag/v1.0.317",
   "mandatory": false
 }\n
