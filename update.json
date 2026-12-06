@@ -1,9 +1,9 @@
 {
   "app": "SPT Business Manager",
-  "versionName": "1.0.223",
-  "versionCode": 100223,
-  "releaseNotes": "Match reference bottom navigation and settings header",
-  "downloadUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/download/v1.0.223/app-debug.apk",
-  "releaseUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/tag/v1.0.223",
+  "versionName": "1.0.224",
+  "versionCode": 100224,
+  "releaseNotes": "Match reference ivory header and bottom navigation styling",
+  "downloadUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/download/v1.0.224/app-debug.apk",
+  "releaseUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/tag/v1.0.224",
   "mandatory": false
 }\n
