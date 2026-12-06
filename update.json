@@ -1,9 +1,9 @@
 {
   "app": "SPT Business Manager",
-  "versionName": "1.0.246",
-  "versionCode": 100246,
-  "releaseNotes": "Clarify staff login and shared access settings",
-  "downloadUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/download/v1.0.246/app-debug.apk",
-  "releaseUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/tag/v1.0.246",
+  "versionName": "1.0.247",
+  "versionCode": 100247,
+  "releaseNotes": "Add edit and delete controls for cashbook expenses",
+  "downloadUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/download/v1.0.247/app-debug.apk",
+  "releaseUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/tag/v1.0.247",
   "mandatory": false
 }\n
