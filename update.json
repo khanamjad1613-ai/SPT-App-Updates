@@ -1,9 +1,9 @@
 {
   "app": "SPT Business Manager",
-  "versionName": "1.0.336",
-  "versionCode": 100336,
-  "releaseNotes": "Retain stock movement audit trail when deleting a transaction",
-  "downloadUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/download/v1.0.336/app-debug.apk",
-  "releaseUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/tag/v1.0.336",
+  "versionName": "1.0.338",
+  "versionCode": 100338,
+  "releaseNotes": "Ensure local tombstones are uploaded even when remote rows are already absent",
+  "downloadUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/download/v1.0.338/app-debug.apk",
+  "releaseUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/tag/v1.0.338",
   "mandatory": false
 }\n
