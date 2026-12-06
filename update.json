@@ -1,9 +1,9 @@
 {
   "app": "SPT Business Manager",
-  "versionName": "1.0.278",
-  "versionCode": 100278,
-  "releaseNotes": "Fix dashboard refresh and custom date filters; simplify stock item form",
-  "downloadUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/download/v1.0.278/app-debug.apk",
-  "releaseUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/tag/v1.0.278",
+  "versionName": "1.0.279",
+  "versionCode": 100279,
+  "releaseNotes": "Fix Sale and Purchase save product lookup cursor columns",
+  "downloadUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/download/v1.0.279/app-debug.apk",
+  "releaseUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/tag/v1.0.279",
   "mandatory": false
 }\n
