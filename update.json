@@ -1,9 +1,9 @@
 {
   "app": "SPT Business Manager",
-  "versionName": "1.0.319",
-  "versionCode": 100319,
-  "releaseNotes": "Remove leftover owner and staff approval code",
-  "downloadUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/download/v1.0.319/app-debug.apk",
-  "releaseUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/tag/v1.0.319",
+  "versionName": "1.0.320",
+  "versionCode": 100320,
+  "releaseNotes": "Remove remaining owner-role metadata from shared workspace",
+  "downloadUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/download/v1.0.320/app-debug.apk",
+  "releaseUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/tag/v1.0.320",
   "mandatory": false
 }\n
