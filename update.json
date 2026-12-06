@@ -1,9 +1,9 @@
 {
   "app": "SPT Business Manager",
-  "versionName": "1.0.280",
-  "versionCode": 100280,
-  "releaseNotes": "Fix product database cursor mappings in stock adjustment, returns and sale",
-  "downloadUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/download/v1.0.280/app-debug.apk",
-  "releaseUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/tag/v1.0.280",
+  "versionName": "1.0.282",
+  "versionCode": 100282,
+  "releaseNotes": "Make entire stock screen vertically scrollable",
+  "downloadUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/download/v1.0.282/app-debug.apk",
+  "releaseUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/tag/v1.0.282",
   "mandatory": false
 }\n
