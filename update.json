@@ -1,9 +1,9 @@
 {
   "app": "SPT Business Manager",
-  "versionName": "1.0.304",
-  "versionCode": 100304,
-  "releaseNotes": "Restore earlier Home dashboard without six quick actions",
-  "downloadUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/download/v1.0.304/app-debug.apk",
-  "releaseUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/tag/v1.0.304",
+  "versionName": "1.0.305",
+  "versionCode": 100305,
+  "releaseNotes": "Queue automatic Drive backups after every saved change",
+  "downloadUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/download/v1.0.305/app-debug.apk",
+  "releaseUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/tag/v1.0.305",
   "mandatory": false
 }\n
