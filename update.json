@@ -1,9 +1,9 @@
 {
   "app": "SPT Business Manager",
-  "versionName": "1.0.248",
-  "versionCode": 100248,
-  "releaseNotes": "Correct expense edit success message",
-  "downloadUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/download/v1.0.248/app-debug.apk",
-  "releaseUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/tag/v1.0.248",
+  "versionName": "1.0.251",
+  "versionCode": 100251,
+  "releaseNotes": "Fix dashboard calendar and border imports for Android build",
+  "downloadUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/download/v1.0.251/app-debug.apk",
+  "releaseUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/tag/v1.0.251",
   "mandatory": false
 }\n
