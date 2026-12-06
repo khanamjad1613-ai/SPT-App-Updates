@@ -1,9 +1,9 @@
 {
   "app": "SPT Business Manager",
-  "versionName": "1.0.276",
-  "versionCode": 100276,
-  "releaseNotes": "Improve stock list typography and color hierarchy",
-  "downloadUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/download/v1.0.276/app-debug.apk",
-  "releaseUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/tag/v1.0.276",
+  "versionName": "1.0.277",
+  "versionCode": 100277,
+  "releaseNotes": "Match SPT dashboard header and chart layout to reference",
+  "downloadUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/download/v1.0.277/app-debug.apk",
+  "releaseUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/tag/v1.0.277",
   "mandatory": false
 }\n
