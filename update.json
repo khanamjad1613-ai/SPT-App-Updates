@@ -1,9 +1,9 @@
 {
   "app": "SPT Business Manager",
-  "versionName": "1.0.258",
-  "versionCode": 100258,
-  "releaseNotes": "Fix backup table list for document sequences",
-  "downloadUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/download/v1.0.258/app-debug.apk",
-  "releaseUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/tag/v1.0.258",
+  "versionName": "1.0.259",
+  "versionCode": 100259,
+  "releaseNotes": "Prefix sequential document numbers with hash",
+  "downloadUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/download/v1.0.259/app-debug.apk",
+  "releaseUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/tag/v1.0.259",
   "mandatory": false
 }\n
