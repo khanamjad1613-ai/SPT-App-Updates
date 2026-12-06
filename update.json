@@ -1,9 +1,9 @@
 {
   "app": "SPT Business Manager",
-  "versionName": "1.0.309",
-  "versionCode": 100309,
-  "releaseNotes": "Add non-destructive record-level merge for shared business data",
-  "downloadUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/download/v1.0.309/app-debug.apk",
-  "releaseUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/tag/v1.0.309",
+  "versionName": "1.0.311",
+  "versionCode": 100311,
+  "releaseNotes": "Harden stable ID migration for repeated legacy rows",
+  "downloadUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/download/v1.0.311/app-debug.apk",
+  "releaseUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/tag/v1.0.311",
   "mandatory": false
 }\n
