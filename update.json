@@ -1,9 +1,9 @@
 {
   "app": "SPT Business Manager",
-  "versionName": "1.0.245",
-  "versionCode": 100245,
-  "releaseNotes": "Add expense history details and delete action",
-  "downloadUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/download/v1.0.245/app-debug.apk",
-  "releaseUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/tag/v1.0.245",
+  "versionName": "1.0.246",
+  "versionCode": 100246,
+  "releaseNotes": "Clarify staff login and shared access settings",
+  "downloadUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/download/v1.0.246/app-debug.apk",
+  "releaseUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/tag/v1.0.246",
   "mandatory": false
 }\n
