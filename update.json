@@ -1,9 +1,9 @@
 {
   "app": "SPT Business Manager",
-  "versionName": "1.0.314",
-  "versionCode": 100314,
-  "releaseNotes": "Add monthly quarterly yearly and custom material sales filters",
-  "downloadUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/download/v1.0.314/app-debug.apk",
-  "releaseUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/tag/v1.0.314",
+  "versionName": "1.0.315",
+  "versionCode": 100315,
+  "releaseNotes": "Prevent overlapping shared sync uploads and preserve changes made during upload",
+  "downloadUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/download/v1.0.315/app-debug.apk",
+  "releaseUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/tag/v1.0.315",
   "mandatory": false
 }\n
