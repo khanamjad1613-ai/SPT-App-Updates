@@ -1,9 +1,9 @@
 {
   "app": "SPT Business Manager",
-  "versionName": "1.0.265",
-  "versionCode": 100265,
-  "releaseNotes": "Carry stock size and thickness into sales, purchases and quotations",
-  "downloadUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/download/v1.0.265/app-debug.apk",
-  "releaseUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/tag/v1.0.265",
+  "versionName": "1.0.267",
+  "versionCode": 100267,
+  "releaseNotes": "Include dimensions in edited quotation line items",
+  "downloadUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/download/v1.0.267/app-debug.apk",
+  "releaseUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/tag/v1.0.267",
   "mandatory": false
 }\n
