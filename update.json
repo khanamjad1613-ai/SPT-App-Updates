@@ -1,9 +1,9 @@
 {
   "app": "SPT Business Manager",
-  "versionName": "1.0.351",
-  "versionCode": 100351,
-  "releaseNotes": "Protect historical records from unsafe party and product deletion",
-  "downloadUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/download/v1.0.351/app-debug.apk",
-  "releaseUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/tag/v1.0.351",
+  "versionName": "1.0.352",
+  "versionCode": 100352,
+  "releaseNotes": "Allow safe editing of legacy transactions with uniquely matched links",
+  "downloadUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/download/v1.0.352/app-debug.apk",
+  "releaseUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/tag/v1.0.352",
   "mandatory": false
 }\n
