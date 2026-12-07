@@ -1,9 +1,9 @@
 {
   "app": "SPT Business Manager",
-  "versionName": "1.0.347",
-  "versionCode": 100347,
-  "releaseNotes": "Allow selecting unlimited sale lines for one challan",
-  "downloadUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/download/v1.0.347/app-debug.apk",
-  "releaseUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/tag/v1.0.347",
+  "versionName": "1.0.346",
+  "versionCode": 100346,
+  "releaseNotes": "Print every challan item across continuation pages",
+  "downloadUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/download/v1.0.346/app-debug.apk",
+  "releaseUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/tag/v1.0.346",
   "mandatory": false
 }\n
