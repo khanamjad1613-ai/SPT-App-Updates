@@ -1,9 +1,9 @@
 {
   "app": "SPT Business Manager",
-  "versionName": "1.0.398",
-  "versionCode": 100398,
-  "releaseNotes": "Harden transaction, return and stock adjustment validation",
-  "downloadUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/download/v1.0.398/app-debug.apk",
-  "releaseUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/tag/v1.0.398",
+  "versionName": "1.0.402",
+  "versionCode": 100402,
+  "releaseNotes": "Fix Compose typography compatibility for dashboard build",
+  "downloadUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/download/v1.0.402/app-debug.apk",
+  "releaseUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/tag/v1.0.402",
   "mandatory": false
 }\n
