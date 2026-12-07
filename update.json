@@ -1,9 +1,9 @@
 {
   "app": "SPT Business Manager",
-  "versionName": "1.0.360",
-  "versionCode": 100360,
-  "releaseNotes": "Match SPT challan register to STM reference layout",
-  "downloadUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/download/v1.0.360/app-debug.apk",
-  "releaseUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/tag/v1.0.360",
+  "versionName": "1.0.362",
+  "versionCode": 100362,
+  "releaseNotes": "Refresh challan sync trigger after schema migration",
+  "downloadUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/download/v1.0.362/app-debug.apk",
+  "releaseUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/tag/v1.0.362",
   "mandatory": false
 }\n
