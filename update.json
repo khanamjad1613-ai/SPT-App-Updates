@@ -1,9 +1,9 @@
 {
   "app": "SPT Business Manager",
-  "versionName": "1.0.369",
-  "versionCode": 100369,
-  "releaseNotes": "Add STM-style tabs and searchable master registers",
-  "downloadUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/download/v1.0.369/app-debug.apk",
-  "releaseUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/tag/v1.0.369",
+  "versionName": "1.0.371",
+  "versionCode": 100371,
+  "releaseNotes": "Apply payment mode filters to linked sales bills",
+  "downloadUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/download/v1.0.371/app-debug.apk",
+  "releaseUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/tag/v1.0.371",
   "mandatory": false
 }\n
