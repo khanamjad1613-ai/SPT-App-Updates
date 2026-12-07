@@ -1,9 +1,9 @@
 {
   "app": "SPT Business Manager",
-  "versionName": "1.0.392",
-  "versionCode": 100392,
-  "releaseNotes": "Keep Challans, Bills and Payments tabs visible in Entries views",
-  "downloadUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/download/v1.0.392/app-debug.apk",
-  "releaseUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/tag/v1.0.392",
+  "versionName": "1.0.393",
+  "versionCode": 100393,
+  "releaseNotes": "Match STM dashboard navigation and custom date filters",
+  "downloadUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/download/v1.0.393/app-debug.apk",
+  "releaseUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/tag/v1.0.393",
   "mandatory": false
 }\n
