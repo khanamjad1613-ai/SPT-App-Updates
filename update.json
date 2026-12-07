@@ -1,9 +1,9 @@
 {
   "app": "SPT Business Manager",
-  "versionName": "1.0.356",
-  "versionCode": 100356,
-  "releaseNotes": "Wire remaining dashboard metrics to their destinations",
-  "downloadUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/download/v1.0.356/app-debug.apk",
-  "releaseUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/tag/v1.0.356",
+  "versionName": "1.0.357",
+  "versionCode": 100357,
+  "releaseNotes": "Make complete stock summary and each material row clickable",
+  "downloadUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/download/v1.0.357/app-debug.apk",
+  "releaseUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/tag/v1.0.357",
   "mandatory": false
 }\n
