@@ -1,9 +1,9 @@
 {
   "app": "SPT Business Manager",
-  "versionName": "1.0.366",
-  "versionCode": 100366,
-  "releaseNotes": "Fix Kotlin string interpolation in payment form",
-  "downloadUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/download/v1.0.366/app-debug.apk",
-  "releaseUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/tag/v1.0.366",
+  "versionName": "1.0.367",
+  "versionCode": 100367,
+  "releaseNotes": "Preserve payment mode and bill links in party ledger entries",
+  "downloadUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/download/v1.0.367/app-debug.apk",
+  "releaseUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/tag/v1.0.367",
   "mandatory": false
 }\n
