@@ -1,9 +1,9 @@
 {
   "app": "SPT Business Manager",
-  "versionName": "1.0.395",
-  "versionCode": 100395,
-  "releaseNotes": "Fix missing Compose Dialog import",
-  "downloadUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/download/v1.0.395/app-debug.apk",
-  "releaseUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/tag/v1.0.395",
+  "versionName": "1.0.397",
+  "versionCode": 100397,
+  "releaseNotes": "Use party ID for payment received and made classification",
+  "downloadUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/download/v1.0.397/app-debug.apk",
+  "releaseUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/tag/v1.0.397",
   "mandatory": false
 }\n
