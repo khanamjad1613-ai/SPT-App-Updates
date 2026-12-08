@@ -1,9 +1,9 @@
 {
   "app": "SPT Business Manager",
-  "versionName": "1.0.465",
-  "versionCode": 100465,
-  "releaseNotes": "Restore comfortable screen sizing and spacing",
-  "downloadUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/download/v1.0.465/app-debug.apk",
-  "releaseUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/tag/v1.0.465",
+  "versionName": "1.0.466",
+  "versionCode": 100466,
+  "releaseNotes": "Centralize document and transaction navigation; remove duplicate shortcuts",
+  "downloadUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/download/v1.0.466/app-debug.apk",
+  "releaseUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/tag/v1.0.466",
   "mandatory": false
 }\n
