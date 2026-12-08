@@ -1,9 +1,9 @@
 {
   "app": "SPT Business Manager",
-  "versionName": "1.0.466",
-  "versionCode": 100466,
-  "releaseNotes": "Centralize document and transaction navigation; remove duplicate shortcuts",
-  "downloadUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/download/v1.0.466/app-debug.apk",
-  "releaseUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/tag/v1.0.466",
+  "versionName": "1.0.467",
+  "versionCode": 100467,
+  "releaseNotes": "Fix quotation tab routing in Entries",
+  "downloadUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/download/v1.0.467/app-debug.apk",
+  "releaseUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/tag/v1.0.467",
   "mandatory": false
 }\n
