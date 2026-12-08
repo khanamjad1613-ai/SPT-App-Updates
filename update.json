@@ -1,9 +1,9 @@
 {
   "app": "SPT Business Manager",
-  "versionName": "1.0.435",
-  "versionCode": 100435,
-  "releaseNotes": "Update SPT launcher icon to Onyx Gold branding",
-  "downloadUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/download/v1.0.435/app-debug.apk",
-  "releaseUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/tag/v1.0.435",
+  "versionName": "1.0.436",
+  "versionCode": 100436,
+  "releaseNotes": "Align dark mode text with Onyx Gold theme",
+  "downloadUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/download/v1.0.436/app-debug.apk",
+  "releaseUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/tag/v1.0.436",
   "mandatory": false
 }\n
