@@ -1,9 +1,9 @@
 {
   "app": "SPT Business Manager",
-  "versionName": "1.0.450",
-  "versionCode": 100450,
-  "releaseNotes": "Use free WhatsApp deep link for due reminders and fix due date compile error",
-  "downloadUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/download/v1.0.450/app-debug.apk",
-  "releaseUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/tag/v1.0.450",
+  "versionName": "1.0.453",
+  "versionCode": 100453,
+  "releaseNotes": "Fix scrollable sale purchase form build error",
+  "downloadUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/download/v1.0.453/app-debug.apk",
+  "releaseUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/tag/v1.0.453",
   "mandatory": false
 }\n
