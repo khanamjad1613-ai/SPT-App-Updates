@@ -1,9 +1,9 @@
 {
   "app": "SPT Business Manager",
-  "versionName": "1.0.463",
-  "versionCode": 100463,
-  "releaseNotes": "Add direct invoice preview from View action",
-  "downloadUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/download/v1.0.463/app-debug.apk",
-  "releaseUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/tag/v1.0.463",
+  "versionName": "1.0.465",
+  "versionCode": 100465,
+  "releaseNotes": "Restore comfortable screen sizing and spacing",
+  "downloadUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/download/v1.0.465/app-debug.apk",
+  "releaseUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/tag/v1.0.465",
   "mandatory": false
 }\n
