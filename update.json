@@ -1,9 +1,9 @@
 {
   "app": "SPT Business Manager",
-  "versionName": "1.0.427",
-  "versionCode": 100427,
-  "releaseNotes": "Disable Android cloud backup for app-private data",
-  "downloadUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/download/v1.0.427/app-debug.apk",
-  "releaseUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/tag/v1.0.427",
+  "versionName": "1.0.432",
+  "versionCode": 100432,
+  "releaseNotes": "Fix extra closing brace in main screen",
+  "downloadUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/download/v1.0.432/app-debug.apk",
+  "releaseUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/tag/v1.0.432",
   "mandatory": false
 }\n
