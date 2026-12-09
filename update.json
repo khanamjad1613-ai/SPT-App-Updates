@@ -1,9 +1,9 @@
 {
   "app": "SPT Business Manager",
-  "versionName": "1.0.480",
-  "versionCode": 100480,
-  "releaseNotes": "Place Quotation before Masters in bottom navigation",
-  "downloadUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/download/v1.0.480/app-debug.apk",
-  "releaseUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/tag/v1.0.480",
+  "versionName": "1.0.482",
+  "versionCode": 100482,
+  "releaseNotes": "Keep optional Maroon theme distinct from default Forest theme",
+  "downloadUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/download/v1.0.482/app-debug.apk",
+  "releaseUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/tag/v1.0.482",
   "mandatory": false
 }\n
