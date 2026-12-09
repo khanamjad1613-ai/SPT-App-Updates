@@ -1,9 +1,9 @@
 {
   "app": "SPT Business Manager",
-  "versionName": "1.0.495",
-  "versionCode": 100495,
-  "releaseNotes": "Prevent duplicate updates and clear stale installer sessions",
-  "downloadUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/download/v1.0.495/app-debug.apk",
-  "releaseUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/tag/v1.0.495",
+  "versionName": "1.0.496",
+  "versionCode": 100496,
+  "releaseNotes": "Keep installer guard until final update result and retry session allocation",
+  "downloadUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/download/v1.0.496/app-debug.apk",
+  "releaseUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/tag/v1.0.496",
   "mandatory": false
 }\n
