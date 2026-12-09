@@ -1,9 +1,9 @@
 {
   "app": "SPT Business Manager",
-  "versionName": "1.0.467",
-  "versionCode": 100467,
-  "releaseNotes": "Fix quotation tab routing in Entries",
-  "downloadUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/download/v1.0.467/app-debug.apk",
-  "releaseUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/tag/v1.0.467",
+  "versionName": "1.0.476",
+  "versionCode": 100476,
+  "releaseNotes": "Remove extra top-level brace after Timber measurement screen",
+  "downloadUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/download/v1.0.476/app-debug.apk",
+  "releaseUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/tag/v1.0.476",
   "mandatory": false
 }\n
