@@ -1,9 +1,9 @@
 {
   "app": "SPT Business Manager",
-  "versionName": "1.0.484",
-  "versionCode": 100484,
-  "releaseNotes": "Restore screenshot-style Entries tabs for Challans, Bills and Payments",
-  "downloadUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/download/v1.0.484/app-debug.apk",
-  "releaseUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/tag/v1.0.484",
+  "versionName": "1.0.485",
+  "versionCode": 100485,
+  "releaseNotes": "Keep Challans Bills Payments tabs visible across Entries screens",
+  "downloadUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/download/v1.0.485/app-debug.apk",
+  "releaseUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/tag/v1.0.485",
   "mandatory": false
 }\n
