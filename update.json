@@ -1,9 +1,9 @@
 {
   "app": "SPT Business Manager",
-  "versionName": "1.0.493",
-  "versionCode": 100493,
-  "releaseNotes": "Persist sale and purchase payment details and due dates",
-  "downloadUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/download/v1.0.493/app-debug.apk",
-  "releaseUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/tag/v1.0.493",
+  "versionName": "1.0.494",
+  "versionCode": 100494,
+  "releaseNotes": "Fix stable Android APK signing key cache path",
+  "downloadUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/download/v1.0.494/app-debug.apk",
+  "releaseUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/tag/v1.0.494",
   "mandatory": false
 }\n
