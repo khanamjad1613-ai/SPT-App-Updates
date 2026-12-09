@@ -1,9 +1,9 @@
 {
   "app": "SPT Business Manager",
-  "versionName": "1.0.517",
-  "versionCode": 100517,
-  "releaseNotes": "Fix challan opening and compact challan list",
-  "downloadUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/download/v1.0.517/app-debug.apk",
-  "releaseUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/tag/v1.0.517",
+  "versionName": "1.0.518",
+  "versionCode": 100518,
+  "releaseNotes": "Use the branded challan PDF for printing",
+  "downloadUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/download/v1.0.518/app-debug.apk",
+  "releaseUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/tag/v1.0.518",
   "mandatory": false
 }\n
