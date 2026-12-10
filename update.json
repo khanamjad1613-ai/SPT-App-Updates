@@ -1,10 +1,10 @@
 {
   "app": "SPT Business Manager",
-  "versionName": "1.0.526",
-  "versionCode": 100526,
-  "releaseNotes": "Add persistent stock groups and backup support",
-  "sha256": "913b407c40a738f5ff23cc9114e130386d709831e9ecd4f485f45acd2c276fcb",
-  "downloadUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/download/v1.0.526/app-debug.apk",
-  "releaseUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/tag/v1.0.526",
+  "versionName": "1.0.528",
+  "versionCode": 100528,
+  "releaseNotes": "Finish group assignment and shared group sync",
+  "sha256": "42a0811c65438880905f0d7ad30fa2de3143a43bcd6b715f33109a3022027d37",
+  "downloadUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/download/v1.0.528/app-debug.apk",
+  "releaseUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/tag/v1.0.528",
   "mandatory": false
 }\n
