@@ -1,10 +1,10 @@
 {
   "app": "SPT Business Manager",
-  "versionName": "1.0.524",
-  "versionCode": 100524,
-  "releaseNotes": "Serialize APK publishing and rebase metadata updates",
-  "sha256": "05e82f139a08a15eb6b0d23f783175f62addeba247d7fcfd6fe431cdcb8b736f",
-  "downloadUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/download/v1.0.524/app-debug.apk",
-  "releaseUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/tag/v1.0.524",
+  "versionName": "1.0.525",
+  "versionCode": 100525,
+  "releaseNotes": "Prevent repeated prompts for the same SPT update version",
+  "sha256": "3222762a55c92a6196e5397c67895fe756e576380bb25ea3cf6d5448338a7198",
+  "downloadUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/download/v1.0.525/app-debug.apk",
+  "releaseUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/tag/v1.0.525",
   "mandatory": false
 }\n
