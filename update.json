@@ -1,10 +1,10 @@
 {
   "app": "SPT Business Manager",
-  "versionName": "1.0.525",
-  "versionCode": 100525,
-  "releaseNotes": "Prevent repeated prompts for the same SPT update version",
-  "sha256": "3222762a55c92a6196e5397c67895fe756e576380bb25ea3cf6d5448338a7198",
-  "downloadUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/download/v1.0.525/app-debug.apk",
-  "releaseUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/tag/v1.0.525",
+  "versionName": "1.0.526",
+  "versionCode": 100526,
+  "releaseNotes": "Add persistent stock groups and backup support",
+  "sha256": "913b407c40a738f5ff23cc9114e130386d709831e9ecd4f485f45acd2c276fcb",
+  "downloadUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/download/v1.0.526/app-debug.apk",
+  "releaseUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/tag/v1.0.526",
   "mandatory": false
 }\n
