@@ -1,10 +1,10 @@
 {
   "app": "SPT Business Manager",
-  "versionName": "1.0.528",
-  "versionCode": 100528,
-  "releaseNotes": "Finish group assignment and shared group sync",
-  "sha256": "42a0811c65438880905f0d7ad30fa2de3143a43bcd6b715f33109a3022027d37",
-  "downloadUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/download/v1.0.528/app-debug.apk",
-  "releaseUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/tag/v1.0.528",
+  "versionName": "1.0.529",
+  "versionCode": 100529,
+  "releaseNotes": "Calculate stock value using weighted average purchase cost",
+  "sha256": "610d7487fc8d2e557c25a2c33ea011ba3f2beb3ab67936cbc6041838d1dc89dc",
+  "downloadUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/download/v1.0.529/app-debug.apk",
+  "releaseUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/tag/v1.0.529",
   "mandatory": false
 }\n
