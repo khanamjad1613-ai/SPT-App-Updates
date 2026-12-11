@@ -1,10 +1,10 @@
 {
   "app": "SPT Business Manager",
-  "versionName": "1.0.529",
-  "versionCode": 100529,
-  "releaseNotes": "Calculate stock value using weighted average purchase cost",
-  "sha256": "610d7487fc8d2e557c25a2c33ea011ba3f2beb3ab67936cbc6041838d1dc89dc",
-  "downloadUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/download/v1.0.529/app-debug.apk",
-  "releaseUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/tag/v1.0.529",
+  "versionName": "1.0.530",
+  "versionCode": 100530,
+  "releaseNotes": "Preserve average stock cost across legacy backup restores and sync",
+  "sha256": "2e2e1e80af7458b5254543a4fa5281c0d813e236f34137158db72220607a27a2",
+  "downloadUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/download/v1.0.530/app-debug.apk",
+  "releaseUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/tag/v1.0.530",
   "mandatory": false
 }\n
