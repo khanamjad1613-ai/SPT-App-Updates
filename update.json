@@ -1,10 +1,10 @@
 {
   "app": "SPT Business Manager",
-  "versionName": "1.0.530",
-  "versionCode": 100530,
-  "releaseNotes": "Preserve average stock cost across legacy backup restores and sync",
-  "sha256": "2e2e1e80af7458b5254543a4fa5281c0d813e236f34137158db72220607a27a2",
-  "downloadUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/download/v1.0.530/app-debug.apk",
-  "releaseUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/tag/v1.0.530",
+  "versionName": "1.0.531",
+  "versionCode": 100531,
+  "releaseNotes": "Remove duplicate SPT banner from Entries challan screen",
+  "sha256": "432e66b4b9ab2792df728cf2b02fea58e032b9c929fbaf60c88abc483b0e674e",
+  "downloadUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/download/v1.0.531/app-debug.apk",
+  "releaseUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/tag/v1.0.531",
   "mandatory": false
 }\n
