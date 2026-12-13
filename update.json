@@ -1,10 +1,10 @@
 {
   "app": "SPT Business Manager",
-  "versionName": "1.0.533",
-  "versionCode": 100533,
-  "releaseNotes": "Improve SPT login activity with detailed device and last-active security info",
-  "sha256": "6f2154d1bf8272a37f130860dfe95c6aa49093e8b14635a626038d8641cc43f3",
-  "downloadUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/download/v1.0.533/app-debug.apk",
-  "releaseUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/tag/v1.0.533",
+  "versionName": "1.0.534",
+  "versionCode": 100534,
+  "releaseNotes": "Prevent device heartbeat from undoing remote logout",
+  "sha256": "bde4c4cdea6033912fe5f515b5e7ed45b867380fa1a270c535c30b3df39a30c4",
+  "downloadUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/download/v1.0.534/app-debug.apk",
+  "releaseUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/tag/v1.0.534",
   "mandatory": false
 }\n
