@@ -1,10 +1,10 @@
 {
   "app": "SPT Business Manager",
-  "versionName": "1.0.531",
-  "versionCode": 100531,
-  "releaseNotes": "Remove duplicate SPT banner from Entries challan screen",
-  "sha256": "432e66b4b9ab2792df728cf2b02fea58e032b9c929fbaf60c88abc483b0e674e",
-  "downloadUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/download/v1.0.531/app-debug.apk",
-  "releaseUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/tag/v1.0.531",
+  "versionName": "1.0.532",
+  "versionCode": 100532,
+  "releaseNotes": "Refresh shared account login UI with a polished SPT sign-in card",
+  "sha256": "1a99d980c69aef96b75cc60fed4936bbb95fa2faae8241023777ecae1f8d07ae",
+  "downloadUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/download/v1.0.532/app-debug.apk",
+  "releaseUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/tag/v1.0.532",
   "mandatory": false
 }\n
