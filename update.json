@@ -1,10 +1,10 @@
 {
   "app": "SPT Business Manager",
-  "versionName": "1.0.536",
-  "versionCode": 100536,
-  "releaseNotes": "Add raw GitHub APK mirror to bypass release asset DNS failures",
-  "sha256": "7afae029556a1f3544d82e373c580a1dfeb1eeabd0dace3d6e68ef3d86e4eafa",
+  "versionName": "1.0.537",
+  "versionCode": 100537,
+  "releaseNotes": "Speed up app updates and show download progress",
+  "sha256": "ad997f2a445d1a91cad3270b69824476d93e2808671e9fa767f665ae98f7381d",
   "downloadUrl": "https://raw.githubusercontent.com/khanamjad1613-ai/SPT-App-Updates/main/apk/app-debug.apk",
-  "releaseUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/tag/v1.0.536",
+  "releaseUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/tag/v1.0.537",
   "mandatory": false
 }\n
