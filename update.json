@@ -1,10 +1,10 @@
 {
   "app": "SPT Business Manager",
-  "versionName": "1.0.559",
-  "versionCode": 100559,
-  "releaseNotes": "Fix Khata PDF launcher message state scope",
-  "sha256": "15a4876c80eb45bb6afb2ef519dcf25de12440d2fefcd00e194a6a2226a5b98b",
+  "versionName": "1.0.560",
+  "versionCode": 100560,
+  "releaseNotes": "Protect linked Khata payments when editing or deleting bills",
+  "sha256": "fe4b628640bf32077e724373f2c721354f39225c4dfa63aaae43effe4d5cf2cb",
   "downloadUrl": "https://raw.githubusercontent.com/khanamjad1613-ai/SPT-App-Updates/main/apk/app-debug.apk",
-  "releaseUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/tag/v1.0.559",
+  "releaseUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/tag/v1.0.560",
   "mandatory": false
 }\n
