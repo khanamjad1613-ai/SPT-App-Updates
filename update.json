@@ -1,10 +1,10 @@
 {
   "app": "SPT Business Manager",
-  "versionName": "1.0.551",
-  "versionCode": 100551,
-  "releaseNotes": "Allow deleting settled parties while preserving transaction history",
-  "sha256": "0fdb4c53b9c2710fdd6ec6fb212a2c6e39205c439f408572b0cc586051d65023",
+  "versionName": "1.0.552",
+  "versionCode": 100552,
+  "releaseNotes": "Clarify party deletion confirmation and preserved history",
+  "sha256": "7c9fd62c75f9009303c2f8b597637fbd69791c2b5514d7e6e28005eeda0c625f",
   "downloadUrl": "https://raw.githubusercontent.com/khanamjad1613-ai/SPT-App-Updates/main/apk/app-debug.apk",
-  "releaseUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/tag/v1.0.551",
+  "releaseUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/tag/v1.0.552",
   "mandatory": false
 }\n
