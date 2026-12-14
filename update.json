@@ -1,10 +1,10 @@
 {
   "app": "SPT Business Manager",
-  "versionName": "1.0.541",
-  "versionCode": 100541,
-  "releaseNotes": "Add Khatabook-style manual party ledger entries",
-  "sha256": "9cc76ba79e448c4cf07b48748a876abd5956bb4287dcd08bc303adf13f140ba7",
+  "versionName": "1.0.542",
+  "versionCode": 100542,
+  "releaseNotes": "Add opening balance entries to customer and supplier khata",
+  "sha256": "45581d02bd3dc597a94686567e33aff9fc380f1e4970159c10082eb14e6c4f18",
   "downloadUrl": "https://raw.githubusercontent.com/khanamjad1613-ai/SPT-App-Updates/main/apk/app-debug.apk",
-  "releaseUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/tag/v1.0.541",
+  "releaseUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/tag/v1.0.542",
   "mandatory": false
 }\n
