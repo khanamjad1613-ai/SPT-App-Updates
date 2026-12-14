@@ -1,10 +1,10 @@
 {
   "app": "SPT Business Manager",
-  "versionName": "1.0.540",
-  "versionCode": 100540,
-  "releaseNotes": "Restore saved SPT login before showing login screen",
-  "sha256": "38c7798224cf633f64dde3c4bbc5cf76b92fe8e3849a22021c51bfb8ab3493c4",
+  "versionName": "1.0.541",
+  "versionCode": 100541,
+  "releaseNotes": "Add Khatabook-style manual party ledger entries",
+  "sha256": "9cc76ba79e448c4cf07b48748a876abd5956bb4287dcd08bc303adf13f140ba7",
   "downloadUrl": "https://raw.githubusercontent.com/khanamjad1613-ai/SPT-App-Updates/main/apk/app-debug.apk",
-  "releaseUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/tag/v1.0.540",
+  "releaseUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/tag/v1.0.541",
   "mandatory": false
 }\n
