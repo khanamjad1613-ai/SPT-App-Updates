@@ -1,10 +1,10 @@
 {
   "app": "SPT Business Manager",
-  "versionName": "1.0.555",
-  "versionCode": 100555,
-  "releaseNotes": "Validate party and outstanding bill for khata payment allocation",
-  "sha256": "279b84c8de797047825f13775b8993cfd2bf8b3d7e92f260bec6fc81658652ff",
+  "versionName": "1.0.556",
+  "versionCode": 100556,
+  "releaseNotes": "Correct opening balance display and prevent duplicate opening entries",
+  "sha256": "c00ec3af4680a242732af81b4ef533385f151bc04c1b3753e532da24b117627e",
   "downloadUrl": "https://raw.githubusercontent.com/khanamjad1613-ai/SPT-App-Updates/main/apk/app-debug.apk",
-  "releaseUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/tag/v1.0.555",
+  "releaseUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/tag/v1.0.556",
   "mandatory": false
 }\n
