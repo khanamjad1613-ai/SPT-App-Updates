@@ -1,10 +1,10 @@
 {
   "app": "SPT Business Manager",
-  "versionName": "1.0.556",
-  "versionCode": 100556,
-  "releaseNotes": "Correct opening balance display and prevent duplicate opening entries",
-  "sha256": "c00ec3af4680a242732af81b4ef533385f151bc04c1b3753e532da24b117627e",
+  "versionName": "1.0.559",
+  "versionCode": 100559,
+  "releaseNotes": "Fix Khata PDF launcher message state scope",
+  "sha256": "15a4876c80eb45bb6afb2ef519dcf25de12440d2fefcd00e194a6a2226a5b98b",
   "downloadUrl": "https://raw.githubusercontent.com/khanamjad1613-ai/SPT-App-Updates/main/apk/app-debug.apk",
-  "releaseUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/tag/v1.0.556",
+  "releaseUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/tag/v1.0.559",
   "mandatory": false
 }\n
