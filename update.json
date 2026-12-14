@@ -1,10 +1,10 @@
 {
   "app": "SPT Business Manager",
-  "versionName": "1.0.545",
-  "versionCode": 100545,
-  "releaseNotes": "Fix khata payment mode dialog formatting",
-  "sha256": "e69edc4409e04a7b35b996d48c469dad0a5e7379daabcf38f76259ce8a8090b7",
+  "versionName": "1.0.549",
+  "versionCode": 100549,
+  "releaseNotes": "Complete khata credit limit and supplier overdue display",
+  "sha256": "48714bbd3db24aaf1e72cd34e29edfb81e38bd9dadb3da4753cbf440e62d93a4",
   "downloadUrl": "https://raw.githubusercontent.com/khanamjad1613-ai/SPT-App-Updates/main/apk/app-debug.apk",
-  "releaseUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/tag/v1.0.545",
+  "releaseUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/tag/v1.0.549",
   "mandatory": false
 }\n
