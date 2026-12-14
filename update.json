@@ -1,10 +1,10 @@
 {
   "app": "SPT Business Manager",
-  "versionName": "1.0.552",
-  "versionCode": 100552,
-  "releaseNotes": "Clarify party deletion confirmation and preserved history",
-  "sha256": "7c9fd62c75f9009303c2f8b597637fbd69791c2b5514d7e6e28005eeda0c625f",
+  "versionName": "1.0.553",
+  "versionCode": 100553,
+  "releaseNotes": "Fix purchase edit stock valuation and remove A-Z stock sorting",
+  "sha256": "25670f64e7f4388f4e348345af5547b6242aebae91cd63c8e2d1f97bf555350c",
   "downloadUrl": "https://raw.githubusercontent.com/khanamjad1613-ai/SPT-App-Updates/main/apk/app-debug.apk",
-  "releaseUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/tag/v1.0.552",
+  "releaseUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/tag/v1.0.553",
   "mandatory": false
 }\n
