@@ -1,10 +1,10 @@
 {
   "app": "SPT Business Manager",
-  "versionName": "1.0.549",
-  "versionCode": 100549,
-  "releaseNotes": "Complete khata credit limit and supplier overdue display",
-  "sha256": "48714bbd3db24aaf1e72cd34e29edfb81e38bd9dadb3da4753cbf440e62d93a4",
+  "versionName": "1.0.550",
+  "versionCode": 100550,
+  "releaseNotes": "Fix Drive backup v7 validation and sync customer credit limits",
+  "sha256": "4d812333815bb92ffdc3782ed7d968aae9004b51ac074c69366e82b4cc6916da",
   "downloadUrl": "https://raw.githubusercontent.com/khanamjad1613-ai/SPT-App-Updates/main/apk/app-debug.apk",
-  "releaseUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/tag/v1.0.549",
+  "releaseUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/tag/v1.0.550",
   "mandatory": false
 }\n
