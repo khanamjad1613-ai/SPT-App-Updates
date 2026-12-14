@@ -1,10 +1,10 @@
 {
   "app": "SPT Business Manager",
-  "versionName": "1.0.550",
-  "versionCode": 100550,
-  "releaseNotes": "Fix Drive backup v7 validation and sync customer credit limits",
-  "sha256": "4d812333815bb92ffdc3782ed7d968aae9004b51ac074c69366e82b4cc6916da",
+  "versionName": "1.0.551",
+  "versionCode": 100551,
+  "releaseNotes": "Allow deleting settled parties while preserving transaction history",
+  "sha256": "0fdb4c53b9c2710fdd6ec6fb212a2c6e39205c439f408572b0cc586051d65023",
   "downloadUrl": "https://raw.githubusercontent.com/khanamjad1613-ai/SPT-App-Updates/main/apk/app-debug.apk",
-  "releaseUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/tag/v1.0.550",
+  "releaseUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/tag/v1.0.551",
   "mandatory": false
 }\n
