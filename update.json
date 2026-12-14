@@ -1,10 +1,10 @@
 {
   "app": "SPT Business Manager",
-  "versionName": "1.0.542",
-  "versionCode": 100542,
-  "releaseNotes": "Add opening balance entries to customer and supplier khata",
-  "sha256": "45581d02bd3dc597a94686567e33aff9fc380f1e4970159c10082eb14e6c4f18",
+  "versionName": "1.0.543",
+  "versionCode": 100543,
+  "releaseNotes": "Polish opening balance display in party ledger",
+  "sha256": "144619252c4ba408fd8796ff447904f5b724e621a8577e8a73091f07ab06b0b6",
   "downloadUrl": "https://raw.githubusercontent.com/khanamjad1613-ai/SPT-App-Updates/main/apk/app-debug.apk",
-  "releaseUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/tag/v1.0.542",
+  "releaseUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/tag/v1.0.543",
   "mandatory": false
 }\n
