@@ -1,10 +1,10 @@
 {
   "app": "SPT Business Manager",
-  "versionName": "1.0.554",
-  "versionCode": 100554,
-  "releaseNotes": "Fix average cost when deleting purchase entry",
-  "sha256": "81096ca8e5cf2e097ad2dab90449c64a806c7181c455c31938bc0dd3416eda6a",
+  "versionName": "1.0.555",
+  "versionCode": 100555,
+  "releaseNotes": "Validate party and outstanding bill for khata payment allocation",
+  "sha256": "279b84c8de797047825f13775b8993cfd2bf8b3d7e92f260bec6fc81658652ff",
   "downloadUrl": "https://raw.githubusercontent.com/khanamjad1613-ai/SPT-App-Updates/main/apk/app-debug.apk",
-  "releaseUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/tag/v1.0.554",
+  "releaseUrl": "https://github.com/khanamjad1613-ai/SPT-App-Updates/releases/tag/v1.0.555",
   "mandatory": false
 }\n
